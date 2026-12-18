@@ -1,15 +1,3 @@
----
-title: Multimodal AI Content Generator
-emoji: 🎬
-colorFrom: purple
-colorTo: pink
-sdk: gradio
-sdk_version: 4.44.0
-app_file: app.py
-pinned: false
-license: mit
----
-
 # Multimodal AI Content Generator
 
 Turns one text prompt into an image, a short video, and spoken narration on CPU.
